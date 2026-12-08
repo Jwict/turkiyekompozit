@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Türkiye Kompozit — Yeni Nesil Altyapı Mühendisliği</title>
+  <meta name="description" content="1994'ten gelen Uyanık Döküm sanayi mirasıyla TS 1478 EN 124 standartlarında D400, C250, B125, A15 kompozit rögar kapakları, yağmur suyu ızgaraları ve telekom ek odaları." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='6' fill='%23161920'/%3E%3Ccircle cx='18' cy='18' r='10' fill='none' stroke='%23F4F4F0' stroke-width='2.2'/%3E%3Cpath d='M12 14h12M18 14v10' stroke='%23F4F4F0' stroke-width='2.2' stroke-linecap='square'/%3E%3Ccircle cx='28' cy='8' r='2.6' fill='%23FF4D1C'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Single-Row Translucent Dark Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#anasayfa" class="brand" aria-label="Türkiye Kompozit Anasayfa">
+        <svg class="brand-mark" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="0.5" y="0.5" width="35" height="35" rx="6" fill="#161920" stroke="rgba(255,255,255,0.16)" />
+          <circle cx="18" cy="18" r="9.5" stroke="#F4F4F0" stroke-width="2" />
+          <path d="M12.5 14.5H23.5M18 14.5V23.5" stroke="#F4F4F0" stroke-width="2" stroke-linecap="square" />
+          <circle cx="28.5" cy="7.5" r="2.5" fill="#FF4D1C" />
+        </svg>
+        <span class="brand-lockup">
+          <span class="brand-wordmark">TÜRKİYE KOMPOZİT</span>
+          <span class="brand-est">EST. 1994 · İSTANBUL</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Ana Menü">
+        <a href="#urunler" class="nav-link">Katalog</a>
+        <a href="#yuk-siniflari" class="nav-link">EN 124</a>
+        <a href="#avantajlar" class="nav-link">Mühendislik</a>
+        <a href="#sektorler" class="nav-link">Sektörler</a>
+        <a href="#kurumsal" class="nav-link">Kurumsal</a>
+        <a href="#iletisim" class="nav-link">İletişim</a>
+        <button type="button" class="nav-link nav-btn" id="headerCatalogBtn">E-Katalog</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-rfq-pill" id="rfqToggleBtn" aria-label="Teklif Listesini Aç">
+          <span class="rfq-pill-label">Teklif</span>
+          <span class="rfq-pill-count" id="rfqCountBadge">[0]</span>
+        </button>
+        <button type="button" class="btn-accent-sm hide-sm" id="openRfqHeaderBtn">
+          Teklif Al <span aria-hidden="true">&#8599;</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div class="mobile-nav-panel" id="mobileNavPanel" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#urunler" class="mobile-nav-link"><span>01</span> Katalog &amp; Ürünler</a>
+        <a href="#yuk-siniflari" class="mobile-nav-link"><span>02</span> TS 1478 EN 124 Yük Sınıfları</a>
+        <a href="#avantajlar" class="mobile-nav-link"><span>03</span> Mühendislik &amp; Karşılaştırma</a>
+        <a href="#sektorler" class="mobile-nav-link"><span>04</span> Uygulama Sektörleri</a>
+        <a href="#kurumsal" class="mobile-nav-link"><span>05</span> Kurumsal Miras (1994)</a>
+        <a href="#iletisim" class="mobile-nav-link"><span>06</span> İletişim &amp; Konum</a>
+        <div class="mobile-nav-meta">
+          <a href="tel:02126712031" class="mono-link">0212 671 20 31</a>
+          <a href="https://wa.me/905334016037" target="_blank" rel="noopener noreferrer" class="mono-link accent">WhatsApp +90 533 401 60 37 &#8599;</a>
+        </div>
+        <button type="button" class="btn-vermilion w-full justify-center" id="mobileRfqBtn">
+          Proje Teklifi Al &#8599;
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Full-Bleed Dark Kinetic Hero with Auto-Advancing Generated Photos -->
+    <section class="hero-section" id="anasayfa">
+      <!-- Auto-Advancing 5-Slide 3D Composite Background Production -->
+      <div class="hero-bg-slideshow" id="heroSlideshow" aria-hidden="true">
+        <div class="hero-bg-slide active">
+          <img src="assets/hero-1.jpg" alt="D400 Yuvarlak Kompozit Rögar Kapağı 3D" />
+        </div>
+        <div class="hero-bg-slide">
+          <img src="assets/hero-2.jpg" alt="Kare Kompozit Rögar Kapağı ve Nervürlü İç Yapı 3D" />
+        </div>
+        <div class="hero-bg-slide">
+          <img src="assets/hero-3.jpg" alt="Kompozit Yağmur Suyu Drenaj Izgarası 3D" />
+        </div>
+        <div class="hero-bg-slide">
+          <img src="assets/hero-4.jpg" alt="4 Parçalı Kompozit Ağaç Dibi Izgarası 3D" />
+        </div>
+        <div class="hero-bg-slide">
+          <img src="assets/hero-5.jpg" alt="Modüler Kompozit Telekom Ek Odası 3D" />
+        </div>
+      </div>
+
+      <!-- Left-side Dark Gradient Scrim for Crisp Headline Contrast while Keeping 3D Products Clear -->
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-foreground">
+        <div class="hero-meta-bar">
+          <div class="meta-live">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="mono-meta">TS 1478 EN 124 · 400 kN SERTİFİKALI ÜRETİM</span>
+          </div>
+          <div class="mono-meta hide-sm">41°04'N 28°48'E · İKİTELLİ OSB, İSTANBUL</div>
+        </div>
+
+        <div class="hero-main-block">
+          <div class="hero-copy-col">
+            <h1 class="hero-display">
+              Altyapı için yeni nesil<br />
+              kompozit mühendisliği<span class="accent-dot">.</span>
+            </h1>
+
+            <p class="hero-lead">
+              1994'ten gelen <strong>Uyanık Döküm</strong> sanayi mirasını modern SMC/BMC kompozit teknolojisiyle buluşturan <strong>Türkiye Kompozit</strong>; çalınmayan, paslanmayan ve 40 tona kadar yük taşıyan altyapı elemanları üretir.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#urunler" class="btn-vermilion">
+                Kataloğu Keşfet <span aria-hidden="true">&#8595;</span>
+              </a>
+              <button type="button" class="btn-glass" id="heroQuoteBtn">
+                Proje Teklifi Al <span aria-hidden="true">&#8599;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Telemetry Strip (Slide Counters Removed) -->
+        <div class="hero-bottom-bar">
+          <div class="hero-telemetry">
+            <div class="tel-cell">
+              <span class="tel-val">40 TON</span>
+              <span class="tel-lbl">D400 Yük Testi</span>
+            </div>
+            <div class="tel-cell">
+              <span class="tel-val accent">%0</span>
+              <span class="tel-lbl">Hurda &amp; Çalınma</span>
+            </div>
+            <div class="tel-cell">
+              <span class="tel-val">1994</span>
+              <span class="tel-lbl">Sanayi Mirası</span>
+            </div>
+            <div class="tel-cell">
+              <span class="tel-val">40+</span>
+              <span class="tel-lbl">Altyapı Ürünü</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Dark Institutional References Strip -->
+    <section class="ref-strip" id="referanslar">
+      <div class="container">
+        <div class="ref-strip-head">
+          <span class="mono-kicker">[01] REFERANSLAR &amp; KAMU TEDARİKİ</span>
+          <span class="ref-sub">Türkiye genelinde belediye, karayolu ve telekom altyapı projelerinde</span>
+        </div>
+        <div class="ref-hairline-grid">
+          <div class="ref-cell">
+            <div class="ref-logo-pad">
+              <img src="https://turkiyekompozit.com.tr/images/clients/8328725516774-372-Ibb_amblem.png" alt="İstanbul Büyükşehir Belediyesi" referrerpolicy="no-referrer" />
+            </div>
+            <span>İstanbul Büyükşehir Belediyesi</span>
+          </div>
+          <div class="ref-cell">
+            <div class="ref-logo-pad">
+              <img src="https://turkiyekompozit.com.tr/images/clients/8355371656528-847-KGM_logo.svg.png" alt="Karayolları Genel Müdürlüğü" referrerpolicy="no-referrer" />
+            </div>
+            <span>Karayolları Genel Müdürlüğü</span>
+          </div>
+          <div class="ref-cell">
+            <div class="ref-logo-pad">
+              <img src="https://turkiyekompozit.com.tr/images/clients/2073277791295-200-640px-T%C3%BCrk_Telekom_logo.svg.png" alt="Türk Telekom" referrerpolicy="no-referrer" />
+            </div>
+            <span>Türk Telekom Altyapı</span>
+          </div>
+          <div class="ref-cell ref-cell-text">
+            <strong>Belediyeler &amp; İSKİ / Su İdareleri</strong>
+            <span>Şehir içi kanalizasyon &amp; yağmur drenajı</span>
+          </div>
+          <div class="ref-cell ref-cell-text">
+            <strong>OSB &amp; Akaryakıt İstasyonları</strong>
+            <span>Antistatik D400 ağır yük çözümleri</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive TS 1478 EN 124 Load-Class Guide -->
+    <section class="section-dark" id="yuk-siniflari">
+      <div class="container">
+        <div class="section-header-arch">
+          <div>
+            <span class="mono-kicker accent">[02] TS 1478 EN 124 STANDART MATRİSİ</span>
+            <h2 class="section-heading">Yük sınıfına göre filtreleyin.</h2>
+          </div>
+          <p class="section-desc">
+            Zemin trafiğine uygun yük sınıfına tıklayarak katalogdaki ürünleri anında süzebilirsiniz.
+          </p>
+        </div>
+
+        <div class="load-strip-grid">
+          <button type="button" class="load-strip-card" data-load-filter="A15">
+            <div class="ls-top">
+              <span class="ls-code">A15</span>
+              <span class="ls-kn">15 kN · 1.5 TON</span>
+            </div>
+            <h3>Yaya &amp; Peyzaj Alanları</h3>
+            <p>Parklar, bisiklet yolları, ağaç dipleri ve bina içi telekom ek odaları.</p>
+            <div class="ls-bar"><span style="width: 22%"></span></div>
+            <span class="ls-action">A15 Ürünlerini Filtrele &#8594;</span>
+          </button>
+
+          <button type="button" class="load-strip-card" data-load-filter="B125">
+            <div class="ls-top">
+              <span class="ls-code">B125</span>
+              <span class="ls-kn">125 kN · 12.5 TON</span>
+            </div>
+            <h3>Kaldırım &amp; Otoparklar</h3>
+            <p>Kaldırımlar, toplu konut site içi yolları ve binek araç otoparkları.</p>
+            <div class="ls-bar"><span style="width: 48%"></span></div>
+            <span class="ls-action">B125 Ürünlerini Filtrele &#8594;</span>
+          </button>
+
+          <button type="button" class="load-strip-card" data-load-filter="C250">
+            <div class="ls-top">
+              <span class="ls-code">C250</span>
+              <span class="ls-kn">250 kN · 25 TON</span>
+            </div>
+            <h3>Bordür &amp; Yağmur Drenajı</h3>
+            <p>Yol kenarı bordür hatları, yağmur suyu kanalları ve ticari araç banketleri.</p>
+            <div class="ls-bar"><span style="width: 74%"></span></div>
+            <span class="ls-action">C250 Ürünlerini Filtrele &#8594;</span>
+          </button>
+
+          <button type="button" class="load-strip-card" data-load-filter="D400">
+            <div class="ls-top">
+              <span class="ls-code accent">D400</span>
+              <span class="ls-kn">400 kN · 40 TON</span>
+            </div>
+            <h3>Karayolu &amp; Ağır Vasıta</h3>
+            <p>Ana arterler, ağır vasıta güzergâhları, OSB sahaları ve akaryakıt istasyonları.</p>
+            <div class="ls-bar"><span style="width: 100%"></span></div>
+            <span class="ls-action">D400 Ürünlerini Filtrele &#8594;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Dark Industrial Product Archive -->
+    <section class="section-dark border-top-dark bg-elevated-band" id="urunler">
+      <div class="container">
+        <div class="catalog-header-row">
+          <div>
+            <span class="mono-kicker accent">[03] ÜRÜN ARŞİVİ &amp; TEKLİF LİSTESİ</span>
+            <h2 class="section-heading">Kompozit altyapı kataloğu.</h2>
+          </div>
+          <div class="catalog-perks">
+            <span>2 Yıl Garanti</span>
+            <span>&bull;</span>
+            <span>Kredi Kartına Taksit</span>
+            <span>&bull;</span>
+            <span>Türkiye Geneli Sevkiyat</span>
+          </div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="arch-search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input
+              type="search"
+              id="productSearchInput"
+              placeholder="Ölçü (600x600, 860), ürün adı veya kod ara..."
+              aria-label="Ürün Ara"
+            />
+          </div>
+
+          <div class="active-load-pill" id="activeLoadFilterBar" hidden>
+            <span class="mono" id="activeLoadFilterText">SINIF: D400</span>
+            <button type="button" id="clearLoadFilterBtn">Temizle &times;</button>
+          </div>
+        </div>
+
+        <div class="cat-filter-strip" id="categoryTabs" role="tablist" aria-label="Ürün Kategorileri">
+          <button type="button" class="cat-pill active" data-category="all">Tümü (15)</button>
+          <button type="button" class="cat-pill" data-category="Rögar Kapakları">Rögar Kapakları</button>
+          <button type="button" class="cat-pill" data-category="Kare Kapaklar">Kare Kapaklar</button>
+          <button type="button" class="cat-pill" data-category="Yağmur Suyu Izgaraları">Yağmur Suyu Izgaraları</button>
+          <button type="button" class="cat-pill" data-category="Ağaç Dibi Izgaraları">Ağaç Dibi Izgaraları</button>
+          <button type="button" class="cat-pill" data-category="Kompozit Ek Odalar">Telekom Ek Odalar</button>
+          <button type="button" class="cat-pill" data-category="Sınır & Akaryakıt">Sınır &amp; Akaryakıt</button>
+        </div>
+
+        <div class="archive-grid" id="productGrid"></div>
+
+        <div class="empty-archive" id="emptyCatalogState" hidden>
+          <p>Seçili filtrelere uygun standart ürün bulunamadı. Özel ölçü ve proje bazlı üretim için bizimle iletişime geçin.</p>
+          <button type="button" class="btn-vermilion" id="resetCatalogFiltersBtn">Tüm Kataloğu Göster</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Material Engineering & Cast Iron vs Composite Comparison -->
+    <section class="section-dark border-top-dark" id="avantajlar">
+      <div class="container">
+        <div class="section-header-arch">
+          <div>
+            <span class="mono-kicker accent">[04] MALZEME MÜHENDİSLİĞİ</span>
+            <h2 class="section-heading">Pik döküm neden artık geçmişte kaldı?</h2>
+          </div>
+          <p class="section-desc">
+            Yüksek basınç altında kalıplanan cam elyaf takviyeli SMC/BMC kompozit yapısı; ağır döküm ve beton elemanların kronik maliyet ve güvenlik sorunlarını çözer.
+          </p>
+        </div>
+
+        <div class="comparison-table-wrap">
+          <table class="comparison-matrix">
+            <thead>
+              <tr>
+                <th>Mühendislik Kriteri</th>
+                <th class="col-comp">Türkiye Kompozit (SMC/BMC)</th>
+                <th>Geleneksel Pik Döküm</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Hurda Değeri &amp; Çalınma Riski</td>
+                <td class="col-comp"><span class="ok-mark">&#10003;</span> %0 Hurda Değeri — Çalınma Riski Yok</td>
+                <td>Yüksek hurda değeri nedeniyle sık çalınır</td>
+              </tr>
+              <tr>
+                <td>Korozyon, Asit &amp; Paslanma</td>
+                <td class="col-comp"><span class="ok-mark">&#10003;</span> Kimyasal &amp; suya tam direnç, sıfır pas</td>
+                <td>Zamanla paslanır, kilit yuvaları kaynar</td>
+              </tr>
+              <tr>
+                <td>Ağırlık &amp; Saha Montajı</td>
+                <td class="col-comp"><span class="ok-mark">&#10003;</span> Hafif yapı — tek personel ile hızlı montaj</td>
+                <td>Ağır iş gücü ve vinç/ekipman gerektirir</td>
+              </tr>
+              <tr>
+                <td>Akustik &amp; Sızdırmazlık</td>
+                <td class="col-comp"><span class="ok-mark">&#10003;</span> EPDM conta ile sessiz geçiş &amp; koku bariyeri</td>
+                <td>Araç geçişinde metal çarpma sesi oluşturur</td>
+              </tr>
+              <tr>
+                <td>Telekom &amp; Sinyal Geçirgenliği</td>
+                <td class="col-comp"><span class="ok-mark">&#10003;</span> Yalıtkan yapı — kablosuz sinyali kesmez</td>
+                <td>Metal gövde sinyal zayıflamasına yol açar</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="eng-cards-grid">
+          <div class="eng-card">
+            <span class="eng-idx">01</span>
+            <h3>Entegre Manuel Kilit</h3>
+            <p>Özel anahtarlı kilitleme mekanizması ile yetkisiz müdahaleleri ve kapak fırlama riskini önler.</p>
+          </div>
+          <div class="eng-card">
+            <span class="eng-idx">02</span>
+            <h3>400 kN Test Yükü</h3>
+            <p>TS 1478 EN 124 D400 sınıfında ağır tonajlı karayolu ve tır trafiği altında yüksek esneme dayanımı.</p>
+          </div>
+          <div class="eng-card">
+            <span class="eng-idx">03</span>
+            <h3>Antistatik Güvenlik</h3>
+            <p>Akaryakıt istasyonları ve endüstriyel tesislerde sürtünme kaynaklı kıvılcım riski oluşturmaz.</p>
+          </div>
+          <div class="eng-card">
+            <span class="eng-idx">04</span>
+            <h3>EPDM Kauçuk Conta</h3>
+            <p>Çerçeve oturma kanalındaki conta sistemi darbe sesini emer ve yüzey suyu sızıntısını azaltır.</p>
+          </div>
+          <div class="eng-card">
+            <span class="eng-idx">05</span>
+            <h3>Bakım Gerektirmez</h3>
+            <p>Yol tuzu, UV ışını ve kanalizasyon gazlarından etkilenmez; boya veya yüzey yenilemesi istemez.</p>
+          </div>
+          <div class="eng-card">
+            <span class="eng-idx">06</span>
+            <h3>Özel Kurum Logosu &amp; Renk</h3>
+            <p>Belediye, telekom operatörü ve site projelerine özel kabartma logo ve peyzaj uyumlu renk üretimi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Indexed Editorial Sectors -->
+    <section class="section-dark border-top-dark bg-elevated-band" id="sektorler">
+      <div class="container">
+        <div class="section-header-arch">
+          <div>
+            <span class="mono-kicker accent">[05] UYGULAMA SEKTÖRLERİ</span>
+            <h2 class="section-heading">Her altyapı sahası için doğru kesit.</h2>
+          </div>
+          <p class="section-desc">
+            Kent estetiğinden ağır sanayi sahalarına kadar dört ana altyapı sektöründe standart ve özel üretim çözümleri.
+          </p>
+        </div>
+
+        <div class="indexed-sectors">
+          <div class="sector-row">
+            <span class="sr-num">01</span>
+            <div class="sr-title-col">
+              <h3>Belediyeler ve Kentsel Altyapı</h3>
+              <span class="sr-tags">D400 Rögar · Yağmur Izgarası · Ağaç Dibi Izgara</span>
+            </div>
+            <p class="sr-desc">Şehir içi cadde, meydan ve park projelerinde çalınmaya karşı güvenli rögar kapakları, yüksek debili yağmur suyu drenaj ızgaraları ve modüler ağaç dibi ızgaraları.</p>
+            <a href="#urunler" class="sr-link" data-jump-cat="Ağaç Dibi Izgaraları">Ürünleri Gör &#8599;</a>
+          </div>
+
+          <div class="sector-row">
+            <span class="sr-num">02</span>
+            <div class="sr-title-col">
+              <h3>Telekomünikasyon ve Fiber Altyapı</h3>
+              <span class="sr-tags">Tip 12 · Tip 15 · Tip 55 · Tip 65 Ek Odalar</span>
+            </div>
+            <p class="sr-desc">Elektriksel yalıtkanlığa sahip, radyo ve fiber sinyallerini etkilemeyen kompozit menhol kapakları ve hafif gövdeli modüler telekom ek odaları.</p>
+            <a href="#urunler" class="sr-link" data-jump-cat="Kompozit Ek Odalar">Ürünleri Gör &#8599;</a>
+          </div>
+
+          <div class="sector-row">
+            <span class="sr-num">03</span>
+            <div class="sr-title-col">
+              <h3>Karayolları ve Akaryakıt İstasyonları</h3>
+              <span class="sr-tags">930×930 Benzinlik Kapağı · D400 Ağır Yük</span>
+            </div>
+            <p class="sr-desc">Kıvılcım çıkarmayan antistatik yapısı, yakıt buharına dirençli sızdırmaz contası ve 40 ton taşıma kapasitesiyle otoyol ve tanker dolum sahaları.</p>
+            <a href="#urunler" class="sr-link" data-jump-cat="Sınır & Akaryakıt">Ürünleri Gör &#8599;</a>
+          </div>
+
+          <div class="sector-row">
+            <span class="sr-num">04</span>
+            <div class="sr-title-col">
+              <h3>Konut Siteleri, AVM ve OSB Projeleri</h3>
+              <span class="sr-tags">Kare Kapaklar · 47–77 cm Sınır Elemanları</span>
+            </div>
+            <p class="sr-desc">Otoparklar, yürüyüş yolları ve endüstriyel tesis girişleri için peyzaj uyumlu kare kapaklar ve paslanmaz esnek kompozit sınır elemanları.</p>
+            <a href="#urunler" class="sr-link" data-jump-cat="Kare Kapaklar">Ürünleri Gör &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Corporate Heritage (1994) -->
+    <section class="section-dark border-top-dark" id="kurumsal">
+      <div class="container">
+        <div class="heritage-grid">
+          <div class="heritage-left">
+            <span class="mono-kicker accent">[06] KURUMSAL MİRASIMIZ</span>
+            <h2 class="section-heading">1994 Uyanık Döküm'den gelen üretim disiplini.</h2>
+            <p class="heritage-copy">
+              1994 yılında döküm sanayi alanında lider firmalardan biri olarak faaliyete başlayan <strong>Uyanık Döküm</strong>'ün otuz yılı aşkın saha tecrübesiyle <strong>Saffet Uyanık</strong> tarafından kurulan <strong>Türkiye Kompozit</strong>; İstanbul Başakşehir İkitelli Organize Esenler Sanayi Sitesi'ndeki tesislerinde yeni nesil kompozit altyapı sistemleri geliştirir.
+            </p>
+            <p class="heritage-copy">
+              Sürekli yenilenen AR-GE laboratuvarımız ve uzman mühendislik kadromuzla; rögar kapaklarından telekom ek odalarına kadar tüm ürün gruplarında sağlamlığı, iş güvenliğini ve sıfır hurda riskini standart hâline getiriyoruz.
+            </p>
+          </div>
+
+          <div class="heritage-right">
+            <div class="blueprint-box">
+              <div class="bp-head">
+                <span class="mono">KESİT // TS 1478 EN 124</span>
+                <span class="mono accent">İKİTELLİ OSB TESİSİ</span>
+              </div>
+              <div class="bp-milestones">
+                <div class="bp-item">
+                  <span class="bp-year">1994</span>
+                  <div>
+                    <strong>Uyanık Döküm Kuruluşu</strong>
+                    <p>Altyapı döküm ve ağır kalıp mühendisliğinde uzmanlaşmanın başlangıcı.</p>
+                  </div>
+                </div>
+                <div class="bp-item">
+                  <span class="bp-year">AR-GE</span>
+                  <div>
+                    <strong>Kompozit Dönüşümü</strong>
+                    <p>Çalınma ve paslanma sorununu bitiren yüksek mukavemetli SMC/BMC formülasyonu.</p>
+                  </div>
+                </div>
+                <div class="bp-item">
+                  <span class="bp-year">2026</span>
+                  <div>
+                    <strong>Türkiye Geneli Proje Tedariki</strong>
+                    <p>7 ana ürün grubu, 40+ model ve kamu/özel sektör projelerine doğrudan fabrika sevkiyatı.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Dark Contact & Direct RFQ Form -->
+    <section class="section-dark border-top-dark bg-elevated-band" id="iletisim">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-details">
+            <span class="mono-kicker accent">[07] MERKEZ &amp; FABRİKA İLETİŞİM</span>
+            <h2 class="section-heading">Projeniz için doğrudan mühendislerimizle görüşün.</h2>
+
+            <div class="contact-list-grid">
+              <div class="c-cell">
+                <span class="c-label">FABRİKA &amp; MERKEZ ADRES</span>
+                <p>İkitelli Organize Esenler Sanayi Sitesi 19. Blok No:8 Başakşehir / İSTANBUL</p>
+                <a href="https://maps.google.com/?q=İkitelli+Organize+Esenler+Sanayi+Sitesi+19.+Blok+No:8+Başakşehir+İstanbul" target="_blank" rel="noopener noreferrer" class="c-action">Google Haritalar'da Aç &#8599;</a>
+              </div>
+
+              <div class="c-cell">
+                <span class="c-label">TELEFON &amp; WHATSAPP</span>
+                <p>
+                  <a href="tel:02126712031"><strong>0212 671 20 31</strong></a><br />
+                  <a href="tel:+905334016037"><strong>+90 533 401 60 37</strong></a>
+                </p>
+                <a href="https://wa.me/905334016037" target="_blank" rel="noopener noreferrer" class="c-action accent">WhatsApp Hattına Bağlan &#8599;</a>
+              </div>
+
+              <div class="c-cell">
+                <span class="c-label">E-POSTA</span>
+                <p><a href="mailto:info@turkiyekompozit.com.tr"><strong>info@turkiyekompozit.com.tr</strong></a></p>
+              </div>
+
+              <div class="c-cell">
+                <span class="c-label">ÇALIŞMA SAATLERİ</span>
+                <p>Pzt–Cum: 08:00 – 18:00<br />Cumartesi: 08:00 – 14:00 (Pazar Kapalı)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-box">
+            <h3>Proje &amp; Toplu Alım Teklif Formu</h3>
+            <p class="cf-sub">Ölçü, yük sınıfı ve adet bilginizi paylaşın; aynı gün fiyat teklifi hazırlayalım.</p>
+
+            <form id="inlineContactForm" class="arch-form">
+              <div class="form-2col">
+                <label class="field">
+                  <span>Ad Soyad / Yetkili *</span>
+                  <input type="text" id="cfName" required placeholder="Örn: Ahmet Yılmaz" />
+                </label>
+                <label class="field">
+                  <span>Firma veya Kurum</span>
+                  <input type="text" id="cfCompany" placeholder="Örn: Belediye / İnşaat A.Ş." />
+                </label>
+              </div>
+
+              <div class="form-2col">
+                <label class="field">
+                  <span>Telefon *</span>
+                  <input type="tel" id="cfPhone" required placeholder="05XX XXX XX XX" />
+                </label>
+                <label class="field">
+                  <span>Ürün Grubu</span>
+                  <select id="cfCategory">
+                    <option value="Kompozit Rögar Kapakları (D400 / B125)">Kompozit Rögar Kapakları (D400 / B125)</option>
+                    <option value="Kompozit Kare Kapaklar">Kompozit Kare Kapaklar</option>
+                    <option value="Yağmur Suyu Izgaraları">Yağmur Suyu Izgaraları</option>
+                    <option value="Ağaç Dibi Izgaraları">Ağaç Dibi Izgaraları</option>
+                    <option value="Telekom Ek Odalar">Telekom Ek Odalar</option>
+                    <option value="Sınır Elemanı & Akaryakıt">Sınır Elemanı &amp; Akaryakıt</option>
+                  </select>
+                </label>
+              </div>
+
+              <label class="field">
+                <span>Ölçü, Yük Sınıfı ve Adet Notu *</span>
+                <textarea id="cfMessage" rows="3" required placeholder="Örn: 40 adet 900x900 D400 rögar kapağı, İstanbul teslim..."></textarea>
+              </label>
+
+              <div class="form-btn-row">
+                <button type="submit" class="btn-vermilion flex-1 justify-center">Talebi Gönder</button>
+                <button type="button" id="cfWhatsappSendBtn" class="btn-glass flex-1 justify-center">WhatsApp ile Gönder &#8599;</button>
+              </div>
+              <div id="cfFeedback" class="form-feedback" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Dark Footer -->
+  <footer class="site-footer">
+    <div class="container footer-top-grid">
+      <div class="footer-brand-block">
+        <div class="footer-brand-lockup">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="0.5" y="0.5" width="35" height="35" rx="6" fill="#161920" stroke="rgba(255,255,255,0.16)" />
+            <circle cx="18" cy="18" r="9.5" stroke="#F4F4F0" stroke-width="2" />
+            <path d="M12.5 14.5H23.5M18 14.5V23.5" stroke="#F4F4F0" stroke-width="2" stroke-linecap="square" />
+            <circle cx="28.5" cy="7.5" r="2.5" fill="#FF4D1C" />
+          </svg>
+          <div>
+            <strong>TÜRKİYE KOMPOZİT</strong>
+            <span>Kompozit Adına Her Şey · Est. 1994</span>
+          </div>
+        </div>
+        <p class="footer-statement">
+          TS 1478 EN 124 standartlarında yüksek mukavemetli kompozit rögar kapakları, yağmur suyu ızgaraları ve telekom altyapı sistemleri üreticisi.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Ürün Grupları</h4>
+        <ul>
+          <li><a href="#urunler" data-footer-cat="Rögar Kapakları">Rögar Kapakları</a></li>
+          <li><a href="#urunler" data-footer-cat="Kare Kapaklar">Kare Kapaklar</a></li>
+          <li><a href="#urunler" data-footer-cat="Yağmur Suyu Izgaraları">Yağmur Suyu Izgaraları</a></li>
+          <li><a href="#urunler" data-footer-cat="Ağaç Dibi Izgaraları">Ağaç Dibi Izgaraları</a></li>
+          <li><a href="#urunler" data-footer-cat="Kompozit Ek Odalar">Telekom Ek Odalar</a></li>
+          <li><a href="#urunler" data-footer-cat="Sınır & Akaryakıt">Sınır &amp; Akaryakıt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Mühendislik</h4>
+        <ul>
+          <li><a href="#yuk-siniflari">EN 124 Yük Sınıfları</a></li>
+          <li><a href="#avantajlar">Pik Döküm Karşılaştırması</a></li>
+          <li><a href="#sektorler">Uygulama Sektörleri</a></li>
+          <li><a href="#kurumsal">1994 Kurumsal Miras</a></li>
+          <li><button type="button" class="footer-btn-link" id="footerCatalogBtn">Dijital E-Katalog</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>İletişim</h4>
+        <ul>
+          <li>İkitelli OSB Esenler San. Sit. 19. Blok No:8 / İstanbul</li>
+          <li><a href="tel:02126712031">0212 671 20 31</a></li>
+          <li><a href="tel:+905334016037">+90 533 401 60 37</a></li>
+          <li><a href="mailto:info@turkiyekompozit.com.tr">info@turkiyekompozit.com.tr</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-row">
+        <span>&copy; 2026 Türkiye Kompozit. Tüm Hakları Saklıdır.</span>
+        <span class="mono">41°04'N 28°48'E · BAŞAKŞEHİR / İSTANBUL</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dark Product Technical Detail Modal -->
+  <div class="modal-backdrop" id="productModalBackdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalProdTitle">
+      <button type="button" class="modal-close-btn" id="closeProductModalBtn" aria-label="Kapat">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-img-stage">
+          <img id="modalProdImg" src="" alt="" referrerpolicy="no-referrer" />
+        </div>
+        <div class="modal-info">
+          <div class="modal-meta-row">
+            <span class="mono-badge" id="modalProdCode"></span>
+            <span class="load-tag" id="modalProdLoad"></span>
+          </div>
+          <h3 id="modalProdTitle" class="modal-title"></h3>
+          <p id="modalProdDesc" class="modal-desc"></p>
+
+          <table class="spec-table">
+            <tbody>
+              <tr><th>Kategori</th><td id="modalSpecCat"></td></tr>
+              <tr><th>Ölçü / Ebat</th><td id="modalSpecDim"></td></tr>
+              <tr><th>Yük Sınıfı &amp; Dayanım</th><td id="modalSpecLoad"></td></tr>
+              <tr><th>Üretim Standardı</th><td>TS 1478 EN 124</td></tr>
+              <tr><th>Donanım</th><td id="modalSpecFeat"></td></tr>
+            </tbody>
+          </table>
+
+          <div class="modal-qty-actions">
+            <div class="qty-control">
+              <button type="button" id="modalQtyMinus" aria-label="Azalt">&minus;</button>
+              <input type="number" id="modalQtyInput" value="10" min="1" aria-label="Adet" />
+              <button type="button" id="modalQtyPlus" aria-label="Artır">+</button>
+            </div>
+            <button type="button" class="btn-vermilion flex-1 justify-center" id="modalAddRfqBtn">
+              + Teklif Listesine Ekle
+            </button>
+          </div>
+          <a id="modalWhatsappLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-glass w-full justify-center">
+            WhatsApp'tan Bu Ürün İçin Fiyat Sor &#8599;
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dark Slide-Over Teklif Listesi (RFQ Drawer) -->
+  <div class="drawer-backdrop" id="rfqDrawerBackdrop" hidden>
+    <aside class="rfq-drawer" role="dialog" aria-modal="true" aria-labelledby="rfqDrawerTitle">
+      <div class="drawer-header">
+        <div>
+          <span class="mono-kicker accent">PROJE TEKLİF LİSTESİ</span>
+          <h3 id="rfqDrawerTitle">Seçili Ürünler</h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="closeRfqDrawerBtn" aria-label="Kapat">&times;</button>
+      </div>
+
+      <div class="drawer-body">
+        <div id="rfqItemsContainer" class="rfq-items-list"></div>
+
+        <form id="rfqSubmitForm" class="rfq-form">
+          <h4>İletişim Bilgileri</h4>
+          <input type="text" id="rfqCustomerName" required placeholder="Ad Soyad / Firma veya Kurum *" />
+          <input type="tel" id="rfqCustomerPhone" required placeholder="Telefon Numaranız *" />
+          <input type="text" id="rfqCustomerCity" placeholder="Sevkiyat İli / Not (Örn: İstanbul, Özel Logo)" />
+
+          <button type="submit" class="btn-glass w-full justify-center">
+            Teklif Talebini Kaydet
+          </button>
+          <button type="button" id="rfqWhatsappBtn" class="btn-vermilion w-full justify-center">
+            Listenizi WhatsApp ile Gönder &#8599;
+          </button>
+          <div id="rfqFormFeedback" class="form-feedback" hidden></div>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Dark Digital E-Katalog Modal -->
+  <div class="modal-backdrop" id="catalogModalBackdrop" hidden>
+    <div class="modal-dialog modal-dialog-sm" role="dialog" aria-modal="true" aria-labelledby="catalogModalTitle">
+      <button type="button" class="modal-close-btn" id="closeCatalogModalBtn" aria-label="Kapat">&times;</button>
+      <span class="mono-kicker accent">TEKNİK DOKÜMANTASYON</span>
+      <h3 id="catalogModalTitle" class="modal-title">Dijital Ürün &amp; Şartname Kataloğu</h3>
+      <p class="modal-desc">
+        7 ana kategorideki 40'tan fazla kompozit altyapı ürününün teknik kesit çizimlerini ve TS 1478 EN 124 şartname föylerini PDF olarak talep edebilirsiniz.
+      </p>
+      <div class="catalog-list-box">
+        <div><strong>01 /</strong> D400 &amp; B125 Kompozit Rögar ve Kare Kapaklar</div>
+        <div><strong>02 /</strong> C250 / D400 Yağmur Suyu &amp; Ağaç Dibi Izgaraları</div>
+        <div><strong>03 /</strong> Tip 12 / 15 / 55 / 65 Telekom Ek Odaları &amp; Sınır Elemanları</div>
+      </div>
+      <div class="form-btn-row" style="flex-direction: column;">
+        <a href="https://wa.me/905334016037?text=Merhaba%20T%C3%BCrkiye%20Kompozit%2C%20PDF%20E-Katalog%20dok%C3%BCman%C4%B1n%C4%B1z%C4%B1%20rica%20ediyorum." target="_blank" rel="noopener noreferrer" class="btn-vermilion w-full justify-center">
+          PDF Kataloğu WhatsApp'tan İste &#8599;
+        </a>
+        <a href="mailto:info@turkiyekompozit.com.tr?subject=PDF%20E-Katalog%20Talebi" class="btn-glass w-full justify-center">
+          E-Posta ile Talep Et
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fixed Always-Visible Green WhatsApp Floating Action Button -->
+  <a
+    href="https://wa.me/905334016037?text=Merhaba%20T%C3%BCrkiye%20Kompozit%2C%20kompozit%20altyap%C4%B1%20%C3%BCr%C3%BCnleriniz%20hakk%C4%B1nda%20bilgi%20ve%20fiyat%20teklifi%20almak%20istiyorum."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-fab"
+    aria-label="WhatsApp ile Hızlı İletişim"
+  >
+    <svg class="wa-fab-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.08c-.24.69-1.42 1.32-1.95 1.4-.51.08-1.15.11-1.85-.11-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.32-5.09-4.52-.15-.2-1.21-1.61-1.21-3.08s.76-2.18 1.03-2.48c.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.4-.44.54-.15.15-.3.31-.13.61.17.3.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.3.15.47.12.64-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.12.07.7-.17 1.39z"/>
+    </svg>
+    <span class="wa-fab-label">WhatsApp Destek</span>
+  </a>
+
+  <!-- Toast Notification -->
+  <div class="toast-banner" id="toastBanner" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
